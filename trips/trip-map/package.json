@@ -16,7 +16,7 @@
   "description": "",
   "devDependencies": {
     "autoprefixer": "^10.0.0",
-    "eslint": "^8.0.0",
+    "eslint": "^10.16.0",
     "husky": "^8.0.0",
     "lint-staged": "^13.0.0",
     "postcss": "^8.0.0",
